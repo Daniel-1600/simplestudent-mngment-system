@@ -1,0 +1,27 @@
+[
+  {
+    "id": "s001",
+    "name": "Daniel",
+    "age": 14,
+    "class": "8B",
+    "grades": [
+      {
+        "subject": "Math",
+        "score": 80
+      },
+      {
+        "subject": "English",
+        "score": 72
+      }
+    ],
+    "averageGrade": 76
+  },
+  {
+    "id": "s002",
+    "name": "Brian Omondi",
+    "age": 16,
+    "class": "10C",
+    "grades": [],
+    "averageGrade": 0
+  }
+]
